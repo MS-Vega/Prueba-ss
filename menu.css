@@ -22,7 +22,9 @@ nav.ltx_TOC.ltx_toc_toc > h6.ltx_title_contents {
   -webkit-user-select: none; user-select: none;
 }
 
-.barra-icono { color: var(--acento); }
+.barra-icono { color: var(--acento);
+              font-size: 1.6rem;
+              line-height: 1;}
 
 /* Panel desplegable: solo del ancho de su contenido */
 nav.ltx_TOC.ltx_toc_toc > .ltx_toclist {
