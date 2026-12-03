@@ -117,7 +117,7 @@ isbn=false"?>
         <p><text font="bold italic" fontsize="50%">Chiquitita itálica y negritas </text></p>
       </para>
       <para xml:id="Ch1.S2.p6">
-        <p>LETRAS EN MAYúSCULAS</p>
+        <p>LETRAS EN MAYÚSCULAS</p>
       </para>
 <!--  %Letras en mayúsculas normales -->      <para xml:id="Ch1.S2.p7">
         <p>Texto en grosor intermedio</p>
