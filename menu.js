@@ -108,7 +108,7 @@ if (listaToc && !listaToc.querySelector('.ltx_tocentry_toc')) {
   // --- Dos logos a la derecha, cada uno con su enlace ---
   var logosInfo = [
     { archivo: 'logo1.svg', url: 'https://texedores.matem.unam.mx/', nombre: 'Texedores' },
-    { archivo: 'logo2.svg', url: 'https://www.matem.unam.mx/', nombre: 'Matem' }
+    { archivo: 'logo2.png', url: 'https://www.matem.unam.mx/', nombre: 'Matem' }
   ];
 
   var logos = document.createElement('span');

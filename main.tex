@@ -2,7 +2,7 @@
 \usepackage{graphicx} % Required for inserting images
 \usepackage[spanish,mexico]{babel}
 \usepackage{soul} %Paquete para subrayar texto
-\usepackage{amssymb} %Paquete para letras sin relleno y fraktur
+\usepackage{amssymb} %Paquete para letras sin relleno y fraktur 
 \usepackage{mathrsfs} %Paquete para letras cursivas cursivas
 
 \usepackage{amsthm}
@@ -14,6 +14,8 @@
 
 \usepackage[makeindex]{imakeidx}
 \makeindex[intoc]
+
+\usepackage{csquotes}
 
 
 \usepackage{hyperref}
@@ -54,7 +56,7 @@ isbn=false]{biblatex}
 
 \chapter{Tipografía}
 
-Aquí vamos a mostrar los distintos \index{distintos} tamaños de fuentes y sus estilos.
+Aquí vamos a mostrar los \index{distintos} tamaños de fuentes y sus estilos.
 \section{Tamaños de fuentes}
 
 \normalsize Este es el tamaño principal.
@@ -98,12 +100,12 @@ Regresamos a tamaño principal.
 
 Para enfatizar \emph{solo una} palabra en el texto %Enfatiza la palabra cambiando a cursiva si es normal y a normal si el texto esta en cursiva
 
-Así se pueden \ul{subrayar} las cosas. % Texto subrayado (se necesita un paquete)
+Así se pueden \ul{subrayar} las cosas. % Texto subrayado (se necesita un paquete) 
 
 
 \section{Familias}\label{sec:familias}
 
-La \textsf{sin patines} (sans-serif) es la family
+La \textsf{sin patines} (sans-serif) es la family 
 {\sffamily Texto sin patines}
 
 {\ttfamily Esta es fuente mono espaciada mix} mix
@@ -134,7 +136,7 @@ $\mathfrak{abcdfg ABCDFG}$ %Letras "Fraktur"
 
 $\mathscr{ABCDF}$ %Estas se llaman letras formales Ralph Smith segun el manual
 
-Por ejemplo, podemos considerar $\mathcal{F}$ una familia de funciones
+Por \enquote{ejemplooooo} ejemplo, podemos considerar $\mathcal{F}$ una familia de funciones
 
 \section{Enunciados distinguidos}
 
@@ -167,7 +169,7 @@ $$
 \section{Listas}
 
 \begin{itemize}
-    \item Un elemento
+    \item Un elemento 
     \item Otro
     \item Y otro más
 \end{itemize}
@@ -189,23 +191,23 @@ $$
 % \renewcommand{\labelenumiii}{$\bigstar$}
 
 \begin{enumerate}[label={(\Alph*)},itemsep=0pt]
-    \item Un elemento
+    \item Un elemento 
     \begin{enumerate}
         \item Segundo elemento
         \begin{itemize}[label={$\bigstar$}]
-            \item otro
+            \item otro 
             \item otro diferente
         \end{itemize}
-        \item Tercer elemento. Como aparece en texto , texto y ás texto más G.~Almazán \ref{sec:familias}
-
+        \item Tercer elemento. Como aparece en texto , texto y ás texto más G.~Almazán \ref{sec:familias} 
+    
         \cite{lamport}.
-
+    
     \end{enumerate}
     \item Otro
     \begin{enumerate}
         \item Segundo elemento
         \item Tercer elemento
-    \end{enumerate}
+    \end{enumerate}    
     \item Y otro más
 \end{enumerate}
 
@@ -216,9 +218,9 @@ $$
     \item[biblatex] Bibliografía usando base de datos.\cite{lamport}
      \item[hyperref] Hipervínculos internos y externos en el documento
     \item[graphicx] Permite insertar y manipular imágenes.
-    \item[tikZ] Para gráficos
+    \item[tikZ] Para gráficos 
     \item[tikzcd] Para dibujar diagramas conmutativos.
-
+   
 \end{description}
 
 
@@ -299,7 +301,7 @@ Dibuja una caja alredeor de la ecuación:
 \end{proof}
 
 
-
+    
 
 \nocite{*}
 

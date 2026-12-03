@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?latexml searchpaths="/Users/mercedesvega/desktop/editorial-latexml,/Users/mercedesvega/desktop/Pss_Dic/automatico/p1"?>
+<?latexml searchpaths="/Users/mercedesvega/desktop/editorial-latexml,/Users/mercedesvega/desktop/grupos2-html/Prueba-ss"?>
 <?latexml class="book" options="10pt"?>
 <?latexml package="graphicx"?>
 <?latexml package="babel" options="spanish,mexico"?>
@@ -13,6 +13,7 @@
 <?latexml package="tikz"?>
 <?latexml package="tikz-cd"?>
 <?latexml package="imakeidx" options="makeindex"?>
+<?latexml package="csquotes"?>
 <?latexml package="hyperref"?>
 <?latexml package="tocbibind"?>
 <?latexml package="biblatex" options="sorting=nyt,
@@ -24,11 +25,11 @@ isbn=false"?>
 <document xmlns="http://dlmf.nist.gov/LaTeXML" xmlns:svg="http://www.w3.org/2000/svg" class="ltx_authors_1line">
   <resource src="LaTeXML.css" type="text/css"/>
   <resource src="ltx-book.css" type="text/css"/>
-<!--  %**** main.tex Line 50 **** -->  <title>Pininos en <text class="ltx_LaTeX_logo" cssstyle="letter-spacing:-0.2em; margin-right:0.1em">L<text cssstyle="font-variant:small-caps;" yoffset="0.4ex">a</text>T<text cssstyle="font-variant:small-caps;font-size:120%" yoffset="-0.2ex">e</text>X</text></title>
+  <title>Pininos en <text class="ltx_LaTeX_logo" cssstyle="letter-spacing:-0.2em; margin-right:0.1em">L<text cssstyle="font-variant:small-caps;" yoffset="0.4ex">a</text>T<text cssstyle="font-variant:small-caps;font-size:120%" yoffset="-0.2ex">e</text>X</text></title>
   <creator role="author">
     <personname>Los tres</personname>
   </creator>
-  <date role="creation">2 de diciembre de 2026</date>
+  <date role="creation">3 de diciembre de 2026</date>
   <TOC lists="toc" scope="global" select="ltx:part | ltx:chapter | ltx:section | ltx:subsection | ltx:appendix | ltx:index | ltx:bibliography">
     <title>Índice general</title>
   </TOC>
@@ -163,7 +164,7 @@ isbn=false"?>
           <p>Se usan paquetes especiales para usarlas final fi<break/>Se usan paquetes especiales para usarlas final fi</p>
         </para>
         <para xml:id="Ch1.S3.SS1.p2">
-          <p>Se usan paquetes especiales para usarlas final fi
+          <p><!--  %**** main.tex Line 125 **** -->Se usan paquetes especiales para usarlas final fi
 Se usan paquetes especiales para usarlas final fi</p>
         </para>
 <!--  %““ al final del parrafo para hacer salto de parrafo -->        <para xml:id="Ch1.S3.SS1.p3">
@@ -242,7 +243,7 @@ Se usan paquetes especiales para usarlas final fi</p>
             </Math></p>
         </para>
 <!--  %Estas se llaman letras formales Ralph Smith segun el manual -->        <para xml:id="Ch1.S3.SS1.p7">
-          <p>Por ejemplo, podemos considerar <Math mode="inline" tex="\mathcal{F}" text="F" xml:id="Ch1.S3.SS1.p7.m1">
+          <p>Por <text class="ltx_inline-quote ltx_outerquote">«ejemplooooo»</text> ejemplo, podemos considerar <Math mode="inline" tex="\mathcal{F}" text="F" xml:id="Ch1.S3.SS1.p7.m1">
               <XMath>
                 <XMTok font="caligraphic" role="UNKNOWN">F</XMTok>
               </XMath>
@@ -361,7 +362,7 @@ Se usan paquetes especiales para usarlas final fi</p>
               </XMath>
             </Math>
           </equation>
-        </para>
+<!--  %**** main.tex Line 150 **** -->        </para>
       </proof>
       <theorem class="ltx_theorem_defi" inlist="thm theorem:defi" xml:id="Thmdefi2">
         <tags>
@@ -528,12 +529,12 @@ Se usan paquetes especiales para usarlas final fi</p>
               <tag role="typerefnum">3rd Elemento</tag>
             </tags>
             <para xml:id="Ch1.S5.I1.i3.p1">
-              <p>Y otro más</p>
+              <p><!--  %**** main.tex Line 175 **** -->Y otro más</p>
             </para>
           </item>
         </itemize>
       </para>
-<!--  %**** main.tex Line 175 **** -->      <proof>
+      <proof>
         <title class="ltx_runin" font="italic">Demostración.</title>
         <para xml:id="Ch1.S5.p2">
           <enumerate xml:id="Ch1.S5.I2">
@@ -647,7 +648,7 @@ Se usan paquetes especiales para usarlas final fi</p>
                           <tag role="typerefnum">2nd Elemento</tag>
                         </tags>
                         <para xml:id="Ch1.S5.I3.i1.I1.i1.I1.i2.p1">
-                          <p>otro diferente</p>
+                          <p><!--  %**** main.tex Line 200 **** -->otro diferente</p>
                         </para>
                       </item>
                     </itemize>
@@ -857,7 +858,7 @@ Se usan paquetes especiales para usarlas final fi</p>
                     </Math></svg:foreignObject>
                 </svg:g>
                 <svg:path d="M 0 -47.24 L 0 164.8" style="fill:none"/>
-<!--  %“x r means to convert ’“x’ from degrees to ˙r˙adians: -->                <svg:g stroke-dasharray="none" stroke-dashoffset="0.0pt" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.0 1.0 -1.0 0.0 0 165.08)">
+<!--  %“x r means to convert ’“x’ from degrees to ˙r˙adians: --><!--  %**** main.tex Line 250 **** -->                <svg:g stroke-dasharray="none" stroke-dashoffset="0.0pt" stroke-linecap="round" stroke-linejoin="round" transform="matrix(0.0 1.0 -1.0 0.0 0 165.08)">
                   <svg:path d="M -2.88 3.32 C -2.35 1.33 -1.18 0.39 0 0 C -1.18 -0.39 -2.35 -1.33 -2.88 -3.32" style="fill:none"/>
                 </svg:g>
                 <svg:g fill="#000000" stroke="#000000" transform="matrix(1.0 0.0 0.0 1.0 -13.47 173.7)">
@@ -1229,7 +1230,7 @@ Se usan paquetes especiales para usarlas final fi</p>
               </XMath>
             </Math>
           </equation>
-          <equation xml:id="Ch2.Ex2">
+<!--  %**** main.tex Line 275 **** -->          <equation xml:id="Ch2.Ex2">
             <Math mode="display" tex="P_{e_{.}i,\Delta}=\sum_{\mathclap{j=1,j\neq k,i}}E_{i}E_{j}B_{ij}\cos(\delta_{%&#10;ij})\delta_{ij,\Delta}+V_{k}E_{i}B_{ik}\cos(\delta_{ik,0})\delta_{ik,\Delta}" text="P _ (list@(e _ . * i, Delta)) = (sum _ (formulae@(j = 1, j not-equals list@(k, i))))@(E _ i * E _ j * B _ (i * j) * cosine@(delta _ (i * j)) * delta _ (list@(i * j, Delta))) + V _ k * E _ i * B _ (i * k) * cosine@(delta _ (list@(i * k, 0))) * delta _ (list@(i * k, Delta))" xml:id="Ch2.Ex2.m1">
               <XMath>
                 <XMApp>
@@ -1237,7 +1238,7 @@ Se usan paquetes especiales para usarlas final fi</p>
                   <XMApp>
                     <XMTok role="SUBSCRIPTOP" scriptpos="post1"/>
                     <XMTok font="italic" role="UNKNOWN">P</XMTok>
-<!--  %**** main.tex Line 275 **** -->                    <XMDual>
+                    <XMDual>
                       <XMApp>
                         <XMTok meaning="list"/>
                         <XMRef idref="Ch2.Ex2.m1.2"/>
