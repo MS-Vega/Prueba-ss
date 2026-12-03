@@ -92,7 +92,7 @@ nav.ltx_TOC.ltx_toc_toc img.barra-logo {
 }
 
 /* Para mantener la posicion */
-.barra-boton, .barra-atras, .barra-logos { flex-shrink: 0; } 
+.barra-boton, .barra-atras, .barra-logos { flex-shrink: 0; }
 .barra-titulo { flex: 1 1 0; min-width: 0; }   /* el título cede espacio y se corta con "…" */
 /*.barra-atras  { margin-left: auto; } */
 .barra-logos  { margin-left: 0; }
@@ -143,4 +143,8 @@ nav.ltx_TOC.ltx_toc_toc,
 .barra-migas { transition: transform 0.25s ease;
 }
 .barra-migas.oculta { transform: translateY(calc(-100% - 2.5rem));
+}
+
+nav.ltx_TOC.ltx_toc_toc .ltx_toclist > .ltx_tocentry_bibliography {
+  margin-inline-start: 0;
 }

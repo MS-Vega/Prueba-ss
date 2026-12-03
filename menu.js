@@ -63,6 +63,25 @@ window.addEventListener('scroll', function () {
   }
 }, { passive: true });
 
+// --- Entrada "Índice general" dentro del propio índice ---
+var listaToc = nav.querySelector(':scope > .ltx_toclist');
+if (listaToc && !listaToc.querySelector('.ltx_tocentry_toc')) {
+  var liToc = document.createElement('li');
+  liToc.className = 'ltx_tocentry ltx_tocentry_toc';
+
+  var aToc = document.createElement('a');
+  aToc.className = 'ltx_ref';
+  aToc.href = '#';
+
+  var tToc = document.createElement('span');
+  tToc.className = 'ltx_text ltx_ref_title';
+  tToc.textContent = textoIndice;   // reutiliza el texto "Índice general" que ya leíste arriba
+
+  aToc.appendChild(tToc);
+  liToc.appendChild(aToc);
+  listaToc.insertBefore(liToc, listaToc.firstChild);   // primera entrada
+}
+
   // --- Título del documento (enlace) ---
   var urlTitulo = '#';   // cambia '#' por la dirección que quieras
   var docTitle = document.querySelector('.ltx_title_document');
